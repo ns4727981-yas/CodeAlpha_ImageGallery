@@ -1,0 +1,56 @@
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    border: none;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+  }
+  
+
+  .card-img-top {
+    transition: transform 0.5s ease;
+    object-fit: cover;
+    height: 200px;
+    background-color: #f0f0f0;
+  }
+  
+  .card:hover .card-img-top {
+    transform: scale(1.05);
+  }
+  
+  
+  .filter-btn-group .btn {
+    border-radius: 20px;
+    margin: 0 4px;
+    transition: all 0.3s ease;
+  }
+  
+
+  #lightboxModal .modal-content {
+    background: transparent;
+  }
+  
+  #lightboxModal .btn-dark {
+    opacity: 0.7;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+  
+  #lightboxModal .btn-dark:hover {
+    opacity: 1;
+  }
+
+  .filter-btn-group .btn.active {
+    background-color: #212529;
+    color: #fff;
+  }
